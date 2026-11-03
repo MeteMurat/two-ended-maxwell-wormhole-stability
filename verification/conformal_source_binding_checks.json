@@ -1,0 +1,39 @@
+{
+  "scope": "Exact source binding of conformal/lapse quadratic energy on a compact smooth core for symbolic arbitrary L=ell(ell+1), hence all ell. No global inverse or spectral assertion.",
+  "sources": [
+    {
+      "file": "R25F_WEAK_OPERATOR.py",
+      "sha256": "86a8ac6d844670abd90a39b4e864bb32fe66d67a9e1fe43c940c46d5d67d1353"
+    },
+    {
+      "file": "monopole_root_general_form.py",
+      "sha256": "7308065107390abf586daace7f43400e636998334a4d8995588579d336f0e573"
+    },
+    {
+      "file": "lowell_graph_generalize.py",
+      "sha256": "761dace5f2bd7b6b22a298194cf070ff09165594fdff411f966e9a2e532445f3"
+    }
+  ],
+  "checks": {
+    "independent_conformal_density_equals_archived_all_term_symbolic_L_density": true,
+    "independent_conformal_density_equals_archived_all_term_ell1_density": true,
+    "full_general_L_diagonal_form_at_L2_equals_original_compact_form": true,
+    "raw_arbitrary_L_graph_increment_matches_general_source": true,
+    "canonical_angular_mass_matches_actual_lowell_source_D": true,
+    "actual_lowell_source_Dsimple_is_exact_for_frozen_w": true,
+    "actual_lowell_g_L_equals_g2_plus_32w_delta": true,
+    "actual_lowell_m_L_equals_m2_plus_D_delta_plus_16wx2_delta2": true,
+    "conformal_curvature_first_variation": true,
+    "lapse_gradient_coefficient_is_negative_in_energy": true,
+    "no_lapse_derivative_times_third_metric_derivative": true,
+    "highest_metric_jet_is_weighted_C2": true
+  },
+  "all_checks_pass": true,
+  "residual_symbolic_L_exact": "0",
+  "residual_ell1_exact": "0",
+  "residual_full_general_form_at_L2_exact": "0",
+  "residual_arbitrary_L_graph_increment_exact": "0",
+  "residual_canonical_angular_mass_exact": "0",
+  "normalization": "Q is epsilon^2 coefficient. Its literal Hessian is 2 times its polarization matrix.",
+  "full_bridge_measure": "r in R and integral |Y_lm|^2 dOmega=1"
+}

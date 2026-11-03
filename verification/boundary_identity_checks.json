@@ -1,0 +1,18 @@
+{
+  "scope": "Exact canonical energy/constraint/flux identities; no global stability claim.",
+  "checks": {
+    "bulk_minus_N_constraint_equals_defects_plus_surface_divergence": true,
+    "kinetic_defect_sign": true,
+    "Maxwell_linear_N_terms_cancel": true,
+    "J_penalty_defect_first_variation": true,
+    "ADM_flux_independent_of_tangential_coefficient": true,
+    "lapse_flux_outward_normal_sign": true
+  },
+  "all_checks_pass": true,
+  "canonical_surface_charge": "F0 sum_ends int (partial_j gamma_ij-partial_i gamma_jj) outward_normal^i dS",
+  "static_lapse_flux": "-2 sum_ends int N h(N) partial_outward N dS",
+  "kinetic_defect": "N^2 A_N/A^2 times pi_ij pi^ij/sqrt(gamma)",
+  "J_defect_linearization": "2 N cJ Sbar_N (delta_Rscalar-Sbar_N delta_N)",
+  "linear_spherical_ADM_surface_per_end": "16 pi F0 mu",
+  "linear_spherical_lapse_surface_per_end": "8 pi a0 F0 nu"
+}

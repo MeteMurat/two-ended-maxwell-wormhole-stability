@@ -1,0 +1,32 @@
+{
+  "new_exact_checks": 37,
+  "all_pass": true,
+  "groups": [
+    {
+      "file": "dirac_identity_checks.json",
+      "count": 13,
+      "all_pass": true
+    },
+    {
+      "file": "conformal_source_binding_checks.json",
+      "count": 12,
+      "all_pass": true
+    },
+    {
+      "file": "boundary_identity_checks.json",
+      "count": 6,
+      "all_pass": true
+    },
+    {
+      "file": "full_quadratic_expansion_checks.json",
+      "count": 6,
+      "all_pass": true
+    }
+  ],
+  "previous_action_checks_retained": 32,
+  "previous_domain_checks_retained": 17,
+  "existing_continuous_auxiliary_proofs_reused": true,
+  "heavy_stability_recomputation_performed": false,
+  "all_L_source_binding_symbolic": true,
+  "new_full_Windows_scientific_replay_required": false
+}

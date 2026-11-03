@@ -1,0 +1,12 @@
+{
+  "scope": "Exact arbitrary symmetric metric / arbitrary Maxwell magnetic expansion, generic coefficient jets, invariant-square normalization. No mode inequality rerun.",
+  "checks": {
+    "full_symmetric_metric_Maxwell_quadratic_expansion": true,
+    "magnetic_conformal_restriction": true,
+    "full_gravitational_configuration_density": true,
+    "invariant_square_epsilon2_coefficient": true,
+    "literal_Hessian_factor_two": true,
+    "exponential_metric_volume_coefficient": true
+  },
+  "all_checks_pass": true
+}

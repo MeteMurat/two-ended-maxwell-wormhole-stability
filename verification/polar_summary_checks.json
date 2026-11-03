@@ -1,0 +1,153 @@
+{
+  "scope": "Rational arithmetic and existing certificate coverage for manuscript assembly; no integrations, PSD proof runs or spectrum computations.",
+  "checks": {
+    "monopole_absolute_cross_matrix_positive": true,
+    "monopole_determinant_exact": true,
+    "monopole_Schur_exact": true,
+    "monopole_full_bridge_normalization_exact": true,
+    "monopole_displayed_lower_bound": true,
+    "monopole_interval_union_exact": true,
+    "quadrupole_actual_lower_bound_exact": true,
+    "quadrupole_lower_exceeds_61_over4": true,
+    "quadrupole_displayed_lower_bound": true,
+    "quadrupole_no_actual_upper_bound_claim": true,
+    "quadrupole_interval_union_exact": true,
+    "dipole_correction_exact": true,
+    "dipole_bound_uniform_small_coupling": true,
+    "ell2_joint_graph_record_and_coverage": true,
+    "ell3_joint_graph_record_and_coverage": true,
+    "ell4_joint_graph_record_and_coverage": true,
+    "ell5_joint_graph_record_and_coverage": true,
+    "ell6_joint_graph_record_and_coverage": true,
+    "ell7_joint_graph_record_and_coverage": true,
+    "ell8_joint_graph_record_and_coverage": true,
+    "ell9_joint_graph_record_and_coverage": true,
+    "highL_19_scalar_certificates_recorded": true,
+    "highL_full_reference_10_scalar_certificates_recorded": true,
+    "angular_polynomial_coefficients_exact": true,
+    "highL_retained_mass_margin_exact": true,
+    "Maxwell_Young_allowance_exact": true,
+    "quadrupole_safe_coercivity_constant": true
+  },
+  "all_checks_pass": true,
+  "count": 27,
+  "derived_bounds": {
+    "monopole_a": "218273327005680903082645635124473804060515222766412846687474607354745616013818082113835/124330809102446660538845562036705210025114037699336929360115994223289874253133343883264",
+    "monopole_b": "80440449807020380520658996792564317896451598791866887840724405962414022332127652693397/994646472819573284310764496293641680200912301594695434880927953786318994025066751066112",
+    "monopole_d": "317589838402216891137425014529050763501208245869067185933988875895135480617749594891253/124330809102446660538845562036705210025114037699336929360115994223289874253133343883264",
+    "monopole_kappa_lower_exact": "199354425107163503804118301954157052327940468225458903842216313168942834055029454203404183053867056695406011763432299965076168677876227224565193588031429452144465415150408551995/88926123956958749368488259714885434622253469191930182644188380474586926376298909602022684499081524273248686313751164820661239205570267689696789390504781116023028385707974459392",
+    "monopole_kappa_lower_decimal": "2.24179820548181434548450947624",
+    "quadrupole_F_lower_exact": "195165432293693259885942439972743753411128770536497291555195568381517015540060984322109186049704974703360414854231971087354671935668254831557158556015/12786682062094304179739022253232809188346257992355721833919106906625522642205759980012773798148063113870651109873281527379754908382364816614564560896",
+    "quadrupole_F_lower_decimal": "15.2631801859103641329203846363",
+    "quadrupole_trial_lower_decimal": "15.4372717662628535907661687640",
+    "quadrupole_twice_gravity_dual_upper_decimal": "0.174091580352489457845784127663",
+    "quadrupole_twice_Maxwell_dual_upper_decimal": "4.74309623874190167567759718041E-60",
+    "dipole_correction_coefficient_exact": "3440001440001716000/88407",
+    "highL_mass_margin_formula": "27*L/100-50/3",
+    "highL_angular_lower_formula": "L-4-2*sqrt(4*L-2)"
+  },
+  "low_angular_graphs": [
+    {
+      "ell": 2,
+      "L": 6,
+      "constant": "1/2000",
+      "intervals": 57
+    },
+    {
+      "ell": 3,
+      "L": 12,
+      "constant": "1/2000",
+      "intervals": 23
+    },
+    {
+      "ell": 4,
+      "L": 20,
+      "constant": "1/2000",
+      "intervals": 16
+    },
+    {
+      "ell": 5,
+      "L": 30,
+      "constant": "1/2000",
+      "intervals": 10
+    },
+    {
+      "ell": 6,
+      "L": 42,
+      "constant": "1/2000",
+      "intervals": 12
+    },
+    {
+      "ell": 7,
+      "L": 56,
+      "constant": "1/2000",
+      "intervals": 12
+    },
+    {
+      "ell": 8,
+      "L": 72,
+      "constant": "1/2000",
+      "intervals": 12
+    },
+    {
+      "ell": 9,
+      "L": 90,
+      "constant": "1/2000",
+      "intervals": 12
+    }
+  ],
+  "sources": [
+    {
+      "path": "monopole_root_work/EVEN_MONOPOLE_MINMAX_CERTIFICATE.json",
+      "sha256": "abc56e6be532ff5c9dca51daed4be38d203e4985f90923a87fc4eed8f05f21b8"
+    },
+    {
+      "path": "ell2_even_physical_work/ELL2_EVEN_FULL_PHYSICAL_CERTIFICATE.json",
+      "sha256": "96408dd541d0a64c5214ed892600cfaeda6904ec91633634c4c19f1dc159f007"
+    },
+    {
+      "path": "physical_ell1_conformal_bound.json",
+      "sha256": "79595a851ae1b5943eb7d13d230b13989d92ff4372529b5c10eba74fdaf76af9"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L6_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "74978251280c9d871b7bf0f0c3bcff2c9bff392cc22a69aea12595072d657ccd"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L12_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "f2fcf6bf9d9285db46c5a784652b6b1b0917740a5a1ae5a1bfbd5f42e66c1413"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L20_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "ab79009293643fcb34f8577dacca3a9d67fa3bcafc90eb0f8b60bf10abc6c6ee"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L30_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "5dc3e70b86cb613fce61a34975397151b9dcdd1086822dd8a5043badbeb844e3"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L42_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "c1ba617f7abfed03bb777dfb09a5223ae7edaecf1d3d8146b3b7ad471f50b85d"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L56_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "f66b9343020bd4ea61a4542d35ba72b103e39da8f6e1c870d8ae95fc9e2d6992"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L72_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "3d0df911d3b7e0f6d0e1f813f05c1ed042e107c630f665e671b1d77fcc828341"
+    },
+    {
+      "path": "physical_ell1_tt_exact_work/L90_JOINT_GRAPH_CERTIFICATE.json",
+      "sha256": "e4ddfea889be191e353f9470208e5fb3f1c9b2b66cb33d59f6130f4a21cec2ef"
+    },
+    {
+      "path": "high_l_analytic_certificate.json",
+      "sha256": "54d27a3b3366ae823a1127515a7883e512c500496fb37cb918ec42c624ee6bbc"
+    },
+    {
+      "path": "high_l_full_reference_certificate.json",
+      "sha256": "b5d3491295b510ab3459b6c922aed5ec59fbaf1a5ca083064492f093b7b8e5c1"
+    }
+  ]
+}

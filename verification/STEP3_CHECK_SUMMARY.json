@@ -1,0 +1,61 @@
+{
+  "scope": "Assembly of the third manuscript item from the existing proved physical energy, with new lightweight exact checks and reproducible explanatory figures. No heavy scientific replay.",
+  "publication": {
+    "file": "action_and_global_linear_stability.pdf",
+    "sha256": "5900163eb3e43efd6f15f20642e6cad99353bdd6f822401d6ab376aaa65df87e",
+    "pages": 33,
+    "numbered_equations": 172,
+    "figures": 2,
+    "tabular_layouts": 4,
+    "captioned_tables": 1,
+    "LaTeX_warnings": 0,
+    "all_pages_visually_reviewed": true,
+    "internal_workflow_labels_in_scientific_text": false
+  },
+  "new_checks": {
+    "rational_endpoint_and_existing_certificate_coverage": 27,
+    "exact_figure_formula_binding": 11,
+    "total_exact_lightweight_checks": 38,
+    "all_pass": true,
+    "separate_directory_figure_reproduction": true,
+    "both_CSV_hashes_match": true
+  },
+  "reused_prior_results": {
+    "action_and_domain_checks": 49,
+    "Hamiltonian_and_quadratic_checks": 37,
+    "completed_Windows_final_checks": 62,
+    "axial_exact_checks": 16,
+    "charge_exact_checks": 23,
+    "structural_exact_checks": 9,
+    "rerun_in_this_item": false
+  },
+  "common_even_quadrupole_lower": "15.26318",
+  "common_lower_supported_by_original_and_completed_Windows_certificates": true,
+  "scientific_scope": {
+    "linear_energy_and_orbital_stability": true,
+    "all_angular_multipoles_and_m": true,
+    "both_radial_reflections_and_asymptotic_ends": true,
+    "neutral_pairs": {
+      "translations": 6,
+      "relative_rotations": 3,
+      "relative_electric_Wilson": 1
+    },
+    "charges_retained": true,
+    "fixed_magnetic_bundle": true,
+    "nonlinear_stability_claim": false,
+    "uniform_global_L2_gap_claim": false,
+    "fixed_frame_neutral_boundedness_claim": false
+  },
+  "reproduction": {
+    "python_release_validation": "3.12.14",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "CSV_sha256": {
+      "kinetic_weights.csv": "bd78ec28e3cf81e218884998e46268071dbb1184818707f159a999db085a570c",
+      "uniform_angular_bounds.csv": "065443c2bf417e9de8208f6e80a2774f14e01c764f04833f95fd11b732df8caf"
+    },
+    "Windows_runner_review": "Read-only static review; no PowerShell runtime in this environment. Windows execution not claimed.",
+    "runner": "MASAUSTUNE_KUR_VE_GORSELLERI_URET_ADIM3.ps1",
+    "runner_default": "New desktop directory, manifest verification, private figure environment and two figures only."
+  }
+}

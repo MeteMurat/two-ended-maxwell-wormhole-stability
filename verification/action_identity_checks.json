@@ -1,0 +1,65 @@
+{
+  "scope": "Exact action identities, unchanged coefficient matching, local kinetic rank, and static equations; not global stability.",
+  "source_sha256": "3b3d9a62650efb5ed52bac2e3088f3a4be9a157ed2ffc2726c30a16149a520f2",
+  "python_sympy_version": "1.14.0",
+  "checks": {
+    "source_match_N": true,
+    "source_match_B": true,
+    "source_match_kappa": true,
+    "source_match_S": true,
+    "source_match_f": true,
+    "source_match_w": true,
+    "source_match_Phi": true,
+    "source_match_D": true,
+    "source_match_E": true,
+    "source_match_rx": true,
+    "source_match_Rrr": true,
+    "source_match_Rtheta": true,
+    "source_match_H": true,
+    "source_match_h": true,
+    "source_match_U": true,
+    "static_equation_lapse": true,
+    "static_equation_radial": true,
+    "static_equation_angular": true,
+    "kinetic_coefficient_identity": true,
+    "nonconstant_kinetic_coefficient": true,
+    "kinetic_asymptotic_normalization": true,
+    "kappa_positive": true,
+    "kinetic_trace_null": true,
+    "kinetic_rank_five": true,
+    "kinetic_nonzero_eigenvalues_positive": true,
+    "full_lapse_kinetic_sign": true,
+    "c1_plateau_homogeneity_defect_nonzero": true,
+    "c2_plateau_homogeneity_defect_nonzero": true,
+    "covariant_action_restricts_termwise_to_ADM": true,
+    "paper_Bernstein_margin_lapse_above_3_over_5": true,
+    "paper_Bernstein_margin_negative_lapse_derivative_above_249_over_1000": true,
+    "paper_Bernstein_margin_Phi_above_3_over_5": true
+  },
+  "all_checks_pass": true,
+  "static_residuals_exact": {
+    "lapse": "0",
+    "radial": "0",
+    "angular": "0"
+  },
+  "values": {
+    "n_throat": "0.627604166718750000000000000000000000000000000",
+    "kappa": "0.0920572917063639323085172017483012040482668842",
+    "A_throat_over_F0": "1.58672199172221186793520123244231687937803742",
+    "A_N_at_x_half_over_F0": "-0.138539991008003983108377376123430632108167699",
+    "h_throat_over_F0": "80.1359644926828610580463736078506039294843523"
+  },
+  "kinetic_hessian_eigenvalues": {
+    "2": 2,
+    "0": 1,
+    "4": 3
+  },
+  "mathematical_scope": {
+    "standard_time_reparametrization_invariant": false,
+    "four_dimensional_covariant_representation": true,
+    "action_equivalence": "Exact in T=t on the common open domain, using identical boundary prescriptions.",
+    "global_stability_rederived": false,
+    "nonlinear_stability_proved": false,
+    "physical_degrees_of_freedom_count_proved": false
+  }
+}

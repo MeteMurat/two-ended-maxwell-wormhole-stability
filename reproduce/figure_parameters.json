@@ -1,0 +1,13 @@
+{
+  "a0": "1/100000000",
+  "magnetic_ratio": "1/1000000000000000000000000000000000000000000000000000000000000",
+  "kinetic_points": 801,
+  "angular_points": 601,
+  "angular_L_min": "110",
+  "angular_L_max": "1100",
+  "units": "F0=b=1 for dimensionless plotted coefficients",
+  "expected_data_sha256": {
+    "kinetic_weights.csv": "bd78ec28e3cf81e218884998e46268071dbb1184818707f159a999db085a570c",
+    "uniform_angular_bounds.csv": "065443c2bf417e9de8208f6e80a2774f14e01c764f04833f95fd11b732df8caf"
+  }
+}

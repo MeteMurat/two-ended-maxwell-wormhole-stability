@@ -1,0 +1,14 @@
+{
+  "model": "fixed two-ended wormhole; a=1e-8, magnetic_ratio=1e-60, b=2e9m",
+  "input_sha256": {
+    "R16_SCATTERING.csv": "22b26b5f68c218d258e54c734e92d1fc905152698174ad20fa1c7b01a943da18",
+    "R16_TRAVEL_RESULTS.json": "ddce0ea667a66e740297bc65dfde9c1e218c0416166d67b0910d55f6efd587f2",
+    "angular_mapping.csv": "5cb4dd5ac99fc787e527030aa563bed10252f40133bf73d7ae91c36d7997290c",
+    "deflection_infinity.csv": "5d9e316a8dcf298546ad81509c94fe2f056b3cb9fb6f657d8e3852abbffb83db",
+    "frequency_and_speed.csv": "9947f700a4adb5d310adaa4aacbc45bcab3da27845ac29c6e1552d32919970ab",
+    "r16_other_end_images.csv": "867fd17fb3011752c119ac472394866ca77aefacb195efca610f4eddffea7f28",
+    "same_end_images.csv": "3c1d508f787767b62f049d22a1ad487a793d2159a5fbb37350d46df36b9414d6",
+    "trajectory_samples.csv": "90fce26de58d10e0ab111a7b7435caaa7d539545d374f8d27ac2c0ef7ec051dc"
+  },
+  "reference_note": "Seven completed CSVs retained exactly. Formula-derived profile CSVs compared with rtol5e-12 atol5e-14. Two stability CSVs reproduced exactly."
+}

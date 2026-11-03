@@ -1,0 +1,80 @@
+{
+  "scope": "Source map for item3 global linear energy/evolution section. Existing established proofs are assembled; no heavy numerical recomputation is performed.",
+  "authoring_file": "global_linear_theorem.tex",
+  "normalization": "Q_red is epsilon^2 coefficient; mathscr A represents the literal 2Q form in the actual kinetic metric.",
+  "new_mathematical_exposition": [
+    "Explicit direct-sum form domain and stiffness operator",
+    "Homogeneous energy completion as the A^(1/2)-norm completion on ker(A)^perp",
+    "Bounded spectral rotation in (A^(1/2)q,v) variables; no inverse spectral-gap assumption",
+    "Neutral positions retained separately with positive canonical momenta",
+    "Uniform polar reconstruction plus compact-local axial representatives"
+  ],
+  "files": [
+    {
+      "file": "research/R16_GLOBAL_LINEAR_ENERGY_ORBITAL_THEOREM.md",
+      "sha256": "c9ea94000ab43cba8b9fff21151aa036f558c2a4c675e4b832d01357b49b3158",
+      "bytes": 26408,
+      "role": "Unified final theorem; covers every physical sign and updates the earlier conditional structural note."
+    },
+    {
+      "file": "research/global_evolution_structural_closure.md",
+      "sha256": "a9f532b6feda096015f8b970898eeb707233fc04ffeb3fac7165d632f7978af6",
+      "bytes": 21646,
+      "role": "Actual kinetic quotient; fixed-mode closed forms; bounded Schur correction; uniform reconstruction and spectral evolution. Historical final-status paragraph is superseded by unified final theorem."
+    },
+    {
+      "file": "research/global_evolution_structural_exact.py",
+      "sha256": "6760d84b868961aa5196efa6fee54816f5dc45fe11b081f714448b9fa5f91354",
+      "bytes": 2306,
+      "role": "Nine short exact structural algebra identities; no integrals or numerical spectrum."
+    },
+    {
+      "file": "research/global_evolution_structural_identities.json",
+      "sha256": "421ca2fb0f3659771225a679a95f3582a7759768f09c4a7f25100491f04cc4e9",
+      "bytes": 670,
+      "role": "Existing 9/9 exact structural checks; not a standalone global stability proof."
+    },
+    {
+      "file": "research/global_evolution_charges_proof.md",
+      "sha256": "b79b8d79fe6f280e10f1718c5b3889ff23eb4c4c56224284e76fe1869ec7010b",
+      "bytes": 10977,
+      "role": "Physical electric, translation and relative-rotation charge pairs; proper quotient."
+    },
+    {
+      "file": "research/global_evolution_boundary_mass_audit.md",
+      "sha256": "27dda358d38ce29c8c928072ed2c9a2ac520b63961c397cd5c818c20c7bec7f7",
+      "bytes": 7641,
+      "role": "Total Hamiltonian and admissible mass tails; canonical charge and homogeneous-extension scope."
+    },
+    {
+      "file": "research/PHYSICAL_POLAR_ALL_L_GRAPH_THEOREM.md",
+      "sha256": "8f12d7cbfa9e77207cdd524f5aa6674619ad33da0e4fc328485c625e7c2c969c",
+      "bytes": 6026,
+      "role": "Uniform high-angular graph, mass-only Maxwell coupling and source-bound distinctions."
+    },
+    {
+      "file": "research/high_l_full_reference_proof.md",
+      "sha256": "1dd545c8ef1c036059f2cafdf53f1dc3865a24a9888fa7aa5da65fe59a27965f",
+      "bytes": 3688,
+      "role": "Full conformal reference recovery, including switched C2 degeneracy, with uniform angular constants."
+    },
+    {
+      "file": "research/high_l_full_reference_certificate.json",
+      "sha256": "b5d3491295b510ab3459b6c922aed5ec59fbaf1a5ca083064492f093b7b8e5c1",
+      "bytes": 3807,
+      "role": "Exact constant Gref_full+R_TT <=1e10 Qgraph for all real L>=110."
+    },
+    {
+      "file": "research/global_evolution_ell2_maxwell_trace.md",
+      "sha256": "9083d7d203d2e362bec9e087cc05ae4335ba5dd265178d36743ac90ee88753fa",
+      "bytes": 5879,
+      "role": "Arbitrary-Maxwell even quadrupole variational extension and safe Qred>=1e-20(R_TT+M_6)."
+    },
+    {
+      "file": "research/ell2_even_physical_proof.md",
+      "sha256": "599b040fb6a861d2afa142c7a9fb793f2bce47b47e6c3360dcca2af4a3fa4bc1",
+      "bytes": 4105,
+      "role": "Final even-quadrupole positive trace result completing the structural theorem."
+    }
+  ]
+}

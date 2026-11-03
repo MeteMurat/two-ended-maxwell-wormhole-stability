@@ -1,0 +1,47 @@
+{
+  "purpose": "Restore an omitted packaging dependency at source/reference_core.py without changing source bytes, checks, or scientific content.",
+  "created_utc": "2026-10-30T18:49:05.784733+00:00",
+  "intended_supplement_relative_path": "source/reference_core.py",
+  "size_bytes": 4988,
+  "sha256": "3b3d9a62650efb5ed52bac2e3088f3a4be9a157ed2ffc2726c30a16149a520f2",
+  "source_archive_filename": "R16_FULL_GLOBAL_LINEAR_20261029.zip",
+  "source_archive_size_bytes": 44093259,
+  "source_archive_sha256": "17e4594fe162829d6216704f2bc6509d13530bd439fdf8edfea079757276bea9",
+  "source_archive_member": "R16_FULL_GLOBAL_LINEAR_20261029/prior/R25F2L_R2/SCIENCE/workspace/r11_physical_redesign_20261024/frame/physical_budget_core.py",
+  "matching_stored_checks": {
+    "verification/action_identity_checks.json": "3b3d9a62650efb5ed52bac2e3088f3a4be9a157ed2ffc2726c30a16149a520f2",
+    "verification/figure_source_binding_checks.json": "3b3d9a62650efb5ed52bac2e3088f3a4be9a157ed2ffc2726c30a16149a520f2"
+  },
+  "identical_alternative": {
+    "archive_filename": "WORMHOLE_R16_KINETIK_KONFORMAL_R1_20261024.zip",
+    "archive_size_bytes": 7744745,
+    "archive_sha256": "b703b792b319a7dfd626bf9e3aa968d2ff542f8ad463abe2db394d6f577933d0",
+    "member": "frozen/r11_physical_redesign_20261024/frame/physical_budget_core.py"
+  },
+  "extraction": "Read only the named ZIP member and write its original bytes to the destination; the filename changes but the contents do not.",
+  "scientific_code_executed": false,
+  "stored_checks_modified": false,
+  "scientific_content_modified": false,
+  "identical_existing_loose_baseline_copies": [
+    {
+      "path": "evidence/physical_budget/physical_budget_core.py",
+      "size_bytes": 4988,
+      "sha256": "3b3d9a62650efb5ed52bac2e3088f3a4be9a157ed2ffc2726c30a16149a520f2"
+    },
+    {
+      "path": "evidence/local_travel_light/frozen/physical_budget_core.py",
+      "size_bytes": 4988,
+      "sha256": "3b3d9a62650efb5ed52bac2e3088f3a4be9a157ed2ffc2726c30a16149a520f2"
+    }
+  ],
+  "active_archive_inventory": {
+    "members": 233,
+    "uncompressed_size_bytes": 71663862,
+    "python_files": 68,
+    "research_python_files": 56,
+    "prior_dependency_python_files": 12,
+    "python_members_with_identical_loose_baseline_copies": 10,
+    "python_members_without_identical_loose_baseline_copies": 58,
+    "conclusion": "The complete active global-linear calculation tree is supplied by R16_FULL_GLOBAL_LINEAR_20261029.zip; the loose evidence and verification folders contain only selected copies, not the complete tree."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Exact formula binding and analytic identities only; no new continuous certificate, integral or spectrum computation.",
+  "sympy_version": "1.14.0",
+  "source_sha256": "3b3d9a62650efb5ed52bac2e3088f3a4be9a157ed2ffc2726c30a16149a520f2",
+  "plotting_script_sha256": "406155e15b81c3e1c433369bceb313a905d75e4ec1e15120ef16a21e4fa564ab",
+  "checks": {
+    "a0_exact": true,
+    "magnetic_ratio_exact": true,
+    "e_exact": true,
+    "d_exact": true,
+    "z2_exact": true,
+    "z3_exact": true,
+    "kappa_exact": true,
+    "lapse_polynomial_exact": true,
+    "Phi_polynomial_exact": true,
+    "all_high_L_comparison_polynomial_exact": true,
+    "retained_mass_endpoint_exact": true
+  },
+  "count": 11,
+  "all_checks_pass": true
+}

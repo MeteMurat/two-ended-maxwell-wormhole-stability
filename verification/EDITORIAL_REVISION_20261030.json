@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-30",
+  "revision": "Physics terminology and citation verification",
+  "all_12_figure_CSV_files_unchanged": true,
+  "scientific_solver_rerun": false,
+  "figure_rendering_rerun": true,
+  "plotting_changes": "Titles, axis/legend terminology, and a visible embedding Z/b label; physical curves and values unchanged.",
+  "research_archive_preserved": {
+    "file": "research_archives/R16_FULL_GLOBAL_LINEAR_20261029.zip",
+    "sha256": "17e4594fe162829d6216704f2bc6509d13530bd439fdf8edfea079757276bea9"
+  },
+  "reference_check": {
+    "articles": 38,
+    "errata": 2,
+    "doi_records": 40
+  },
+  "github_scope": {
+    "repo": "MeteMurat/finite-domain-wormhole-fr-reconstruction",
+    "url": "https://github.com/MeteMurat/finite-domain-wormhole-fr-reconstruction",
+    "commit": "b69c1860cc7ff214c8b1264d5d0b0cded3303c5e",
+    "tree_sha": "6407747e7d3d64e3f55fd83ebaa8039f50856cff",
+    "tree_truncated": false,
+    "entries": 1117,
+    "scope": "Earlier finite-domain f(R) reconstruction; README does not claim a specified complete covariant solution or dynamical stability. Current JCAP preferred-foliation full calculation sources have not been verified present.",
+    "date_checked_user": "2026-10-30"
+  }
+}

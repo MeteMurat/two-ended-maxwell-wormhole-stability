@@ -1,0 +1,288 @@
+{
+  "reproduction_complete": true,
+  "logical_figure_count": 11,
+  "rendered_file_count": 33,
+  "csv_count": 12,
+  "archived_csv_copied_exactly": true,
+  "stability_csv_recomputed_exactly": true,
+  "formula_profile_reference_checks": 3,
+  "scope": "Rendering authenticated completed optical data; exact stability formulas; fixed-background tidal/embedding formulas. No heavy stability replay; no fresh ray-boundary solving.",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "validation": [
+    {
+      "input": "R16_SCATTERING.csv",
+      "sha256": "22b26b5f68c218d258e54c734e92d1fc905152698174ad20fa1c7b01a943da18",
+      "passed": true
+    },
+    {
+      "input": "R16_TRAVEL_RESULTS.json",
+      "sha256": "ddce0ea667a66e740297bc65dfde9c1e218c0416166d67b0910d55f6efd587f2",
+      "passed": true
+    },
+    {
+      "input": "angular_mapping.csv",
+      "sha256": "5cb4dd5ac99fc787e527030aa563bed10252f40133bf73d7ae91c36d7997290c",
+      "passed": true
+    },
+    {
+      "input": "deflection_infinity.csv",
+      "sha256": "5d9e316a8dcf298546ad81509c94fe2f056b3cb9fb6f657d8e3852abbffb83db",
+      "passed": true
+    },
+    {
+      "input": "frequency_and_speed.csv",
+      "sha256": "9947f700a4adb5d310adaa4aacbc45bcab3da27845ac29c6e1552d32919970ab",
+      "passed": true
+    },
+    {
+      "input": "r16_other_end_images.csv",
+      "sha256": "867fd17fb3011752c119ac472394866ca77aefacb195efca610f4eddffea7f28",
+      "passed": true
+    },
+    {
+      "input": "same_end_images.csv",
+      "sha256": "3c1d508f787767b62f049d22a1ad487a793d2159a5fbb37350d46df36b9414d6",
+      "passed": true
+    },
+    {
+      "input": "trajectory_samples.csv",
+      "sha256": "90fce26de58d10e0ab111a7b7435caaa7d539545d374f8d27ac2c0ef7ec051dc",
+      "passed": true
+    },
+    {
+      "input": "embedding_profile.csv",
+      "comparison": "rtol=5e-12, atol=5e-14",
+      "passed": true
+    },
+    {
+      "input": "radial_tidal_profiles.csv",
+      "comparison": "rtol=5e-12, atol=5e-14",
+      "passed": true
+    },
+    {
+      "input": "static_support_profile.csv",
+      "comparison": "rtol=5e-12, atol=5e-14",
+      "passed": true
+    }
+  ],
+  "figures": [
+    {
+      "file": "positive_kinetic_weights.png",
+      "sha256": "c83f63304fa66ce8c35de189ff3c799e797ccd702fdee842969e9f5c0a398dc6",
+      "bytes": 117843
+    },
+    {
+      "file": "positive_kinetic_weights.pdf",
+      "sha256": "c9f5bba04c4ec677ff08cb2580ff8557d77b6c67eb5d1b619d5757dba9f822c0",
+      "bytes": 20929
+    },
+    {
+      "file": "positive_kinetic_weights.svg",
+      "sha256": "d594d18c753d88f968b04eb9e4287d7bb7081747e84c8518fc2c534b1d06202e",
+      "bytes": 23541
+    },
+    {
+      "file": "uniform_angular_bounds.png",
+      "sha256": "426fcbc40f18709bf5433619896bbbfb7c68e03592bd4ab809bfca59926d8511",
+      "bytes": 122163
+    },
+    {
+      "file": "uniform_angular_bounds.pdf",
+      "sha256": "77fbbc00e7d84c2be0e948f76b396df7dece96a965828761e2d73421f6e8084c",
+      "bytes": 37606
+    },
+    {
+      "file": "uniform_angular_bounds.svg",
+      "sha256": "d2e25a791c96487e225618ba43434a6cf068f89d227a2df90def76c470f5b1d4",
+      "bytes": 87886
+    },
+    {
+      "file": "deflection.png",
+      "sha256": "2ff81a32184f6dcaf717cb4e56c81d4a0d75cb6256db0a2537a7ab89efddbfaf",
+      "bytes": 80895
+    },
+    {
+      "file": "deflection.pdf",
+      "sha256": "88a4e8fcfd0d13fb925f3fce8121469d8e0d532dbf01340ab5498b3252706683",
+      "bytes": 20343
+    },
+    {
+      "file": "deflection.svg",
+      "sha256": "5fb20274d3bd0ad2a1b4bf074a680b8f72c238ac58a56a95968b23352696fd0e",
+      "bytes": 22271
+    },
+    {
+      "file": "embedding.png",
+      "sha256": "83e7e5cbc48fb59bec0bbdbe1450b4199bcfc47727346f8d9b4f2dc9506855f2",
+      "bytes": 852865
+    },
+    {
+      "file": "embedding.pdf",
+      "sha256": "d5041780a51354f8258dcd967140f977016a31fe4e31088afd50b7d009c76680",
+      "bytes": 370708
+    },
+    {
+      "file": "embedding.svg",
+      "sha256": "53da3f02252af4b021be688831d6a5e66b85449a5d6e13184f3e0ca657e9609c",
+      "bytes": 622630
+    },
+    {
+      "file": "frequency_speed.png",
+      "sha256": "87135537632acbcd7953d1aeae34094c2ff93dc9f48cb2b4b47937276628af6b",
+      "bytes": 105266
+    },
+    {
+      "file": "frequency_speed.pdf",
+      "sha256": "6550fd9c6b0b136fec8ea1a3e87d970bce5bb041e0e0592d847183caa6184ecc",
+      "bytes": 18791
+    },
+    {
+      "file": "frequency_speed.svg",
+      "sha256": "bbaadba727c57f22fdcced3f2ca9e6472778f32d36c9a340b3d23fcbe8990704",
+      "bytes": 29169
+    },
+    {
+      "file": "ray_profiles.png",
+      "sha256": "240fe29d5eca58c87e66d0875e8875254a513d760df74a134df613eb19bbc7de",
+      "bytes": 185374
+    },
+    {
+      "file": "ray_profiles.pdf",
+      "sha256": "d550e2379c8dcb4a1818d6287b3a6dc4def67140c25d5401043eb58fa5ec5baa",
+      "bytes": 21352
+    },
+    {
+      "file": "ray_profiles.svg",
+      "sha256": "e3598741d2130feb8c46268ca561c3daf7023a11ce28f233ae2be1773eafd90d",
+      "bytes": 33540
+    },
+    {
+      "file": "images_and_delays.png",
+      "sha256": "14e6108c13fd39ceadd6d776a895e6167d1fe8541145c707a7791c17689214c6",
+      "bytes": 97038
+    },
+    {
+      "file": "images_and_delays.pdf",
+      "sha256": "06194725c729232e140ba22073b7c72e29fd0f0cfe0daadb42168017ffb54cd5",
+      "bytes": 20682
+    },
+    {
+      "file": "images_and_delays.svg",
+      "sha256": "83e386f08b241e19954e4c32d2fef6b1ddb821e00ad185c37da33c2f4fd9d814",
+      "bytes": 35299
+    },
+    {
+      "file": "other_end_delays.png",
+      "sha256": "9f3c1cac8c9b8368935251db12cf4f240e3338e8351d7d92687ca565302ce69d",
+      "bytes": 54422
+    },
+    {
+      "file": "other_end_delays.pdf",
+      "sha256": "cbdf9af7e3afbc14a065c3ddeda6a74f8593950c2bee54ea4e5e94e8f8b31cec",
+      "bytes": 10431
+    },
+    {
+      "file": "other_end_delays.svg",
+      "sha256": "ed601b5bedaeaebd9b04753cd594d1e3e7c421a2dd906f612deee93854f3be59",
+      "bytes": 8218
+    },
+    {
+      "file": "angular_mapping.png",
+      "sha256": "096bf94d02bd6dc934d604e839849292bee4802ca09331daf3a7b036096cdf6b",
+      "bytes": 238889
+    },
+    {
+      "file": "angular_mapping.pdf",
+      "sha256": "6262b2c77f3510c92cba10574d717285c693eb662e6ca1411ee6c2475ae12ab6",
+      "bytes": 22017
+    },
+    {
+      "file": "angular_mapping.svg",
+      "sha256": "c1b53f7d16c01ebd1441f79ce83d5b608102972a3d3242b8b4cafb1cd627f35d",
+      "bytes": 56768
+    },
+    {
+      "file": "transit_tides_stations.png",
+      "sha256": "6d8b244a8e005279da2e710e899473e3fcad01697be5c814a365394f21d9d03f",
+      "bytes": 201261
+    },
+    {
+      "file": "transit_tides_stations.pdf",
+      "sha256": "b950c4a2755f0292eb12d70d312e81552edf70b6d2fc0afee8c8fb5ae7648142",
+      "bytes": 22342
+    },
+    {
+      "file": "transit_tides_stations.svg",
+      "sha256": "d56046dc1d4449dd385c506e42409e499caab2abda0707d942309302b993b3ce",
+      "bytes": 82461
+    },
+    {
+      "file": "deflection_high_precision.png",
+      "sha256": "b0a76f4fc3f7b4745d20bf636f31b179cddac1d47c2bfdef2657d74b84818106",
+      "bytes": 92253
+    },
+    {
+      "file": "deflection_high_precision.pdf",
+      "sha256": "eae336fe53c71e05f49522786db88b59307aa2c07a76be7b75d9a240fe413428",
+      "bytes": 19638
+    },
+    {
+      "file": "deflection_high_precision.svg",
+      "sha256": "01dc8e075f17efce61cea76ca338609fe22fec25cc6e5fa51df9296ab1b9b863",
+      "bytes": 20685
+    }
+  ],
+  "data": [
+    {
+      "file": "R16_SCATTERING.csv",
+      "sha256": "22b26b5f68c218d258e54c734e92d1fc905152698174ad20fa1c7b01a943da18"
+    },
+    {
+      "file": "angular_mapping.csv",
+      "sha256": "5cb4dd5ac99fc787e527030aa563bed10252f40133bf73d7ae91c36d7997290c"
+    },
+    {
+      "file": "deflection_infinity.csv",
+      "sha256": "5d9e316a8dcf298546ad81509c94fe2f056b3cb9fb6f657d8e3852abbffb83db"
+    },
+    {
+      "file": "embedding_profile.csv",
+      "sha256": "8c16a1b697708ad240925a6ce77d5b8c5ec390489b5e8e511d4d0d2dbf30ee92"
+    },
+    {
+      "file": "frequency_and_speed.csv",
+      "sha256": "9947f700a4adb5d310adaa4aacbc45bcab3da27845ac29c6e1552d32919970ab"
+    },
+    {
+      "file": "kinetic_weights.csv",
+      "sha256": "bd78ec28e3cf81e218884998e46268071dbb1184818707f159a999db085a570c"
+    },
+    {
+      "file": "r16_other_end_images.csv",
+      "sha256": "867fd17fb3011752c119ac472394866ca77aefacb195efca610f4eddffea7f28"
+    },
+    {
+      "file": "radial_tidal_profiles.csv",
+      "sha256": "05d5728d9d70dee6e193a39f66afa0792edc670781902edec3fd04652291d8b7"
+    },
+    {
+      "file": "same_end_images.csv",
+      "sha256": "3c1d508f787767b62f049d22a1ad487a793d2159a5fbb37350d46df36b9414d6"
+    },
+    {
+      "file": "static_support_profile.csv",
+      "sha256": "ef5e7ecd19d249dbbd053c9bcdc3a0518790f94211c52ddd2d2e694c42bbc3e2"
+    },
+    {
+      "file": "trajectory_samples.csv",
+      "sha256": "90fce26de58d10e0ab111a7b7435caaa7d539545d374f8d27ac2c0ef7ec051dc"
+    },
+    {
+      "file": "uniform_angular_bounds.csv",
+      "sha256": "065443c2bf417e9de8208f6e80a2774f14e01c764f04833f95fd11b732df8caf"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Hamiltonian signs and linear scalar Dirac identities; no modal positivity claim.",
+  "checks": {
+    "curvature_trace": true,
+    "hamiltonian_lapse_is_negative_lagrangian_lapse": true,
+    "trace_secondary_is_twice_radial_plus_two_angular": true,
+    "background_lapse_secondary_zero": true,
+    "background_trace_secondary_zero": true,
+    "Legendre_lapse_kinetic_derivative": true,
+    "kinetic_conformal_weight_minus_three": true,
+    "Maxwell_conformal_weight_minus_one": true,
+    "scalar_Dirac_inverse": true,
+    "scalar_Dirac_bracket_matrix": true,
+    "remaining_physical_bracket_canonical": true,
+    "Schur_reduction_exact": true,
+    "auxiliary_stationarity_exact": true
+  },
+  "all_checks_pass": true,
+  "background_trace_secondary": "0",
+  "background_lapse_secondary": "0"
+}

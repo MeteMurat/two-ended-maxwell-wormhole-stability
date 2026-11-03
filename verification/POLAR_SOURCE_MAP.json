@@ -1,0 +1,286 @@
+{
+  "source_root": "stability_source/R16_FULL_GLOBAL_LINEAR_20261029/research",
+  "scope": "Physical polar inequalities assembled from the unchanged action and existing continuous proofs. Final unified theorem supersedes historically conditional intermediate prose. Sector-level full-global=false flags are not global conclusions.",
+  "files": [
+    {
+      "sector": "monopole",
+      "research_relative_path": "MONOPOLE_GLOBAL_KAPPA_PROOF.md",
+      "bytes": 6009,
+      "sha256": "4e444f8fd7f3cd472ceb40e2f361b50c79267cb0173a581ba2efde934574f053"
+    },
+    {
+      "sector": "monopole",
+      "research_relative_path": "monopole_root_work/EVEN_MONOPOLE_MINMAX_CERTIFICATE.json",
+      "bytes": 91381,
+      "sha256": "abc56e6be532ff5c9dca51daed4be38d203e4985f90923a87fc4eed8f05f21b8"
+    },
+    {
+      "sector": "monopole",
+      "research_relative_path": "monopole_physical_mixed_form.py",
+      "bytes": 2462,
+      "sha256": "7737235da557a6c47aefe9ce6d16ba3135595a2d9a8c7d7cb6eb90b5150c91a0"
+    },
+    {
+      "sector": "dipole",
+      "research_relative_path": "physical_ell1_conformal_proof.md",
+      "bytes": 7925,
+      "sha256": "ab84587ab85a35ba0f8bf9728f0a4ec276d503cf19335b11f6a4822a8e447500"
+    },
+    {
+      "sector": "dipole",
+      "research_relative_path": "physical_ell1_conformal_bound.json",
+      "bytes": 29628,
+      "sha256": "79595a851ae1b5943eb7d13d230b13989d92ff4372529b5c10eba74fdaf76af9"
+    },
+    {
+      "sector": "dipole",
+      "research_relative_path": "global_evolution_charges_proof.md",
+      "bytes": 10977,
+      "sha256": "b79b8d79fe6f280e10f1718c5b3889ff23eb4c4c56224284e76fe1869ec7010b"
+    },
+    {
+      "sector": "joint_graph",
+      "research_relative_path": "physical_ell1_TT_joint_graph.py",
+      "bytes": 2687,
+      "sha256": "ee2b3e4df94a1e3db71cf0f14a2fe0400189566c99fa0233bc65dafb2a73b51b"
+    },
+    {
+      "sector": "joint_graph",
+      "research_relative_path": "PHYSICAL_POLAR_ALL_L_GRAPH_THEOREM.md",
+      "bytes": 6026,
+      "sha256": "8f12d7cbfa9e77207cdd524f5aa6674619ad33da0e4fc328485c625e7c2c969c"
+    },
+    {
+      "sector": "joint_graph",
+      "research_relative_path": "PHYSICAL_POLAR_ALL_L_GRAPH_SUMMARY.json",
+      "bytes": 5392,
+      "sha256": "aba840a7d15c43b081fa3fff042716842b99a5a8cb0002cead39700799979967"
+    },
+    {
+      "sector": "high_angular",
+      "research_relative_path": "high_l_analytic_proof.md",
+      "bytes": 4702,
+      "sha256": "4308407369136dcad4aecc2a4fef54d6ac6bd3cde5b662ab5b0fc66c111ebf35"
+    },
+    {
+      "sector": "high_angular",
+      "research_relative_path": "high_l_analytic_certificate.json",
+      "bytes": 5992,
+      "sha256": "54d27a3b3366ae823a1127515a7883e512c500496fb37cb918ec42c624ee6bbc"
+    },
+    {
+      "sector": "high_angular",
+      "research_relative_path": "high_l_analytic_audit.json",
+      "bytes": 256,
+      "sha256": "03a1198004d3928dcc5f50ef89cf5d49ad23e49cd5e51cc259ed5b2661726f0b"
+    },
+    {
+      "sector": "high_angular",
+      "research_relative_path": "high_l_full_reference_proof.md",
+      "bytes": 3688,
+      "sha256": "1dd545c8ef1c036059f2cafdf53f1dc3865a24a9888fa7aa5da65fe59a27965f"
+    },
+    {
+      "sector": "high_angular",
+      "research_relative_path": "high_l_full_reference_certificate.json",
+      "bytes": 3807,
+      "sha256": "b5d3491295b510ab3459b6c922aed5ec59fbaf1a5ca083064492f093b7b8e5c1"
+    },
+    {
+      "sector": "high_angular",
+      "research_relative_path": "physical_tt_Phi_upper_certificate.json",
+      "bytes": 244,
+      "sha256": "54f153a565b182df6041070b5f2adc8149ab22e81453fdd9ebd44d1898f2ee10"
+    },
+    {
+      "sector": "even_quadrupole",
+      "research_relative_path": "ell2_even_physical_proof.md",
+      "bytes": 4105,
+      "sha256": "599b040fb6a861d2afa142c7a9fb793f2bce47b47e6c3360dcca2af4a3fa4bc1"
+    },
+    {
+      "sector": "even_quadrupole",
+      "research_relative_path": "global_evolution_ell2_maxwell_trace.md",
+      "bytes": 5879,
+      "sha256": "9083d7d203d2e362bec9e087cc05ae4335ba5dd265178d36743ac90ee88753fa"
+    },
+    {
+      "sector": "even_quadrupole",
+      "research_relative_path": "ell2_even_physical_work/ELL2_EVEN_FULL_PHYSICAL_CERTIFICATE.json",
+      "bytes": 117837,
+      "sha256": "96408dd541d0a64c5214ed892600cfaeda6904ec91633634c4c19f1dc159f007"
+    },
+    {
+      "sector": "final_assembly",
+      "research_relative_path": "R16_GLOBAL_LINEAR_ENERGY_ORBITAL_THEOREM.md",
+      "bytes": 26408,
+      "sha256": "c9ea94000ab43cba8b9fff21151aa036f558c2a4c675e4b832d01357b49b3158"
+    },
+    {
+      "sector": "final_assembly",
+      "research_relative_path": "global_evolution_structural_closure.md",
+      "bytes": 21646,
+      "sha256": "a9f532b6feda096015f8b970898eeb707233fc04ffeb3fac7165d632f7978af6"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L6_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 14965,
+      "sha256": "74978251280c9d871b7bf0f0c3bcff2c9bff392cc22a69aea12595072d657ccd"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L12_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 13360,
+      "sha256": "f2fcf6bf9d9285db46c5a784652b6b1b0917740a5a1ae5a1bfbd5f42e66c1413"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L20_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 12968,
+      "sha256": "ab79009293643fcb34f8577dacca3a9d67fa3bcafc90eb0f8b60bf10abc6c6ee"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L30_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 12626,
+      "sha256": "5dc3e70b86cb613fce61a34975397151b9dcdd1086822dd8a5043badbeb844e3"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L42_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 12637,
+      "sha256": "c1ba617f7abfed03bb777dfb09a5223ae7edaecf1d3d8146b3b7ad471f50b85d"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L56_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 12617,
+      "sha256": "f66b9343020bd4ea61a4542d35ba72b103e39da8f6e1c870d8ae95fc9e2d6992"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L72_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 12584,
+      "sha256": "3d0df911d3b7e0f6d0e1f813f05c1ed042e107c630f665e671b1d77fcc828341"
+    },
+    {
+      "sector": "finite_angular",
+      "research_relative_path": "physical_ell1_tt_exact_work/L90_JOINT_GRAPH_CERTIFICATE.json",
+      "bytes": 12546,
+      "sha256": "e4ddfea889be191e353f9470208e5fb3f1c9b2b66cb33d59f6130f4a21cec2ef"
+    }
+  ],
+  "notation": {
+    "Q": "epsilon squared energy coefficient, Hessian2B",
+    "t": "full metric perturbation in canonical pairing",
+    "s": "t/2, used for existing TT graph reference constants",
+    "a_T,C_T,D_T": "half-metric strain TT components",
+    "mathcal_R_T": "integral Phi(R^2|D s|^2+|s|^2)dr after angular normalization",
+    "M_L": "L-indexed Maxwellform, L=ell(ell+1); dipole M2, quadrupole M6",
+    "unit_trace": "F_EM numerical lower bound and original trial integrals use one half-bridge at v(0)=1; all physical comparisons extend with consistent doubling"
+  },
+  "figure_formulas": {
+    "angular_lower": "L-4-2*sqrt(4*L-2)",
+    "angular_comparison": "L/2",
+    "mass_margin": "27*L/100-50/3",
+    "domain": "L>=110; actual harmonics ell>=10",
+    "interpretation": "Analytic lower bounds, not eigenvalues or physical spectral-gap estimates"
+  },
+  "simple_recheck": "verify_polar_summary.py performs exact endpoint arithmetic and interval-union checks only; it does not rerun interval integration or PSD proofs.",
+  "claim_pointers": [
+    {
+      "manuscript_label": "eq:monopole-comparison",
+      "source": "monopole_root_work/EVEN_MONOPOLE_MINMAX_CERTIFICATE.json",
+      "json_pointers": [
+        "/certified_absolute_cross_comparison_matrix",
+        "/comparison_interpretation",
+        "/determinant_lower"
+      ]
+    },
+    {
+      "manuscript_label": "eq:monopole-normalization",
+      "source": "monopole_root_work/EVEN_MONOPOLE_MINMAX_CERTIFICATE.json",
+      "json_pointers": [
+        "/conditional_schur_lower",
+        "/conditional_kappa0_lower_with_Iupper_32_over15",
+        "/normalization",
+        "/intervals"
+      ]
+    },
+    {
+      "manuscript_label": "eq:polar-dipole-bound",
+      "source": "physical_ell1_conformal_bound.json",
+      "json_pointers": [
+        "/q_independent_conformal_gauge_identity",
+        "/exact_auxiliary_source_cross_term",
+        "/trace_source_weighted_mass_upper",
+        "/Schur_correction_constant_upper",
+        "/conformal_source_reduced_static_energy_lower_bound"
+      ]
+    },
+    {
+      "manuscript_label": "eq:polar-explicit-graph",
+      "source": "physical_ell1_TT_joint_graph.py",
+      "pointer_type": "complete exact algebraic definition",
+      "note": "This file defines TT amplitudes, graph density and all three joint invariant squares."
+    },
+    {
+      "manuscript_label": "eq:polar-finite-graph",
+      "source_pattern": "physical_ell1_tt_exact_work/L{6,12,20,30,42,56,72,90}_JOINT_GRAPH_CERTIFICATE.json",
+      "json_pointers": [
+        "/constant",
+        "/exact_candidate_coefficients",
+        "/Bernstein_degree",
+        "/intervals",
+        "/matrix_PSD",
+        "/reference"
+      ]
+    },
+    {
+      "manuscript_label": "eq:polar-high-graph",
+      "source": "high_l_analytic_certificate.json",
+      "json_pointers": [
+        "/L_domain",
+        "/potential_lower_bound",
+        "/mass_remainder_lower",
+        "/cross_cost_upper",
+        "/curvature_cost_upper",
+        "/angular_bound",
+        "/scalar_certificates"
+      ]
+    },
+    {
+      "manuscript_label": "eq:polar-full-reference",
+      "source": "high_l_full_reference_certificate.json",
+      "json_pointers": [
+        "/constant_Ccore",
+        "/constant_C2TT",
+        "/full_reference_bound",
+        "/recovery_identity",
+        "/sigma_cutoff_used",
+        "/scalar_certificates"
+      ]
+    },
+    {
+      "manuscript_label": "eq:quadrupole-positive-scalar",
+      "source": "ell2_even_physical_work/ELL2_EVEN_FULL_PHYSICAL_CERTIFICATE.json",
+      "json_pointers": [
+        "/trace_v0_normalization",
+        "/trial_energy_integral",
+        "/graph_dual_error_integral",
+        "/maxwell_dual_error_integral",
+        "/actual_F_EM_lower_bound",
+        "/actual_F_EM_upper_bound_claimed",
+        "/integration",
+        "/intervals"
+      ]
+    },
+    {
+      "manuscript_label": "eq:polar-even-quadrupole-bound",
+      "source": "global_evolution_ell2_maxwell_trace.md",
+      "pointer_type": "rank-one physical Schur comparison and trace-lift bound",
+      "note": "The same reasoning is assembled in R16_GLOBAL_LINEAR_ENERGY_ORBITAL_THEOREM.md and global_evolution_structural_closure.md."
+    }
+  ]
+}

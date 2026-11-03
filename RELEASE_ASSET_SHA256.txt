@@ -1,0 +1,11 @@
+File: COMPLETE_LINEAR_STABILITY_COMPUTATIONS_NO_VENDOR_WHEEL.zip
+SHA-256: 1248abf072fb92c29021f8c048e654e9eb2aec6753ac6374bd630ce034636418
+Content: 232/233 original archive members; third-party Windows wheel omitted.
+
+Original preserved research archive member from PRD_Supplementary_Material.zip:
+Name: research_archives/R16_FULL_GLOBAL_LINEAR_20261029.zip
+SHA-256: 17e4594fe162829d6216704f2bc6509d13530bd439fdf8edfea079757276bea9
+
+Original source supplement:
+Name: PRD_Supplementary_Material.zip
+SHA-256: 21f5fc504e3d8a93bbc8e05e0dcd404ac48fd61a0a05bd68265ab998af1df474

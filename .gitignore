@@ -1,0 +1,19 @@
+# Generated local files
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fdb_latexmk
+*.fls
+.venv/
+venv/
+.mplconfig/
+generated_figures/
+generated_data/
+.DS_Store
+Thumbs.db
+# Large proof assets are attached to the tagged release, not tracked by Git
+release_assets/

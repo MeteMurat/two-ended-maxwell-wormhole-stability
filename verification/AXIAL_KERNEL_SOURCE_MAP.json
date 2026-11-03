@@ -1,0 +1,91 @@
+{
+  "scope": "Publication derivation of the complete angular axial form and exact ten-dimensional physical neutral kernel; unmodified archived exact verification records reused. No heavy recomputation.",
+  "normalization": "Full metric perturbation; all harmonics integralY²=1; Q is epsilon² coefficient and literal Hessian is2Q polarization.",
+  "axial_energy": "Qax=1/2 integral [R²Phi L(L-2)(beta-Gprime)²+N L(chiprime-ar-q_m beta)²]dr",
+  "neutral_kernel": {
+    "end_translations": 6,
+    "relative_rotations": 3,
+    "relative_U1_Wilson": 1,
+    "total": 10
+  },
+  "existing_exact_checks": {
+    "axial": 16,
+    "charges": 23,
+    "all_true": true,
+    "rerun_in_this_item": false
+  },
+  "physical_scope": "Same magnetic U(1) bundle; all angular modes/m and both radial reflection sectors; retain finite canonical end charges and neutral drift.",
+  "sources": [
+    {
+      "path": "prior/R17_axial_source/frozen/r17_global_stability_20261024/polar/ODD_SECTOR_GLOBAL_ENERGY_THEOREM.txt",
+      "sha256": "ce4f2f9a845317c72648b4abdc04b7e843a597a0364870dba1422263c74bcd27",
+      "bytes": 11109,
+      "purpose": "Exact all-multipole axial sum of squares, harmonic normalizations, radial metric path and Maxwell coframe proof."
+    },
+    {
+      "path": "prior/R17_axial_source/frozen/r17_global_stability_20261024/polar/check_odd_sector_factorization.py",
+      "sha256": "09b083329aab299b669ce04bb9873b3010ae5e5bea2a99eed229ba2dc11ceb75",
+      "bytes": 4930,
+      "purpose": "Generic arbitrary radial profile/axisymmetric curvature, magnetic contraction and harmonic identities; original unmodified source."
+    },
+    {
+      "path": "research/global_evolution_axial_source_verification.json",
+      "sha256": "97d143e3edb6f492f8cd1759669147aeb4e02214fef350954c9d40cda31b931f",
+      "bytes": 1919,
+      "purpose": "Archived successful 16/16 exact checks; historical sector-only scope flags remain unchanged."
+    },
+    {
+      "path": "research/global_evolution_charges_proof.md",
+      "sha256": "b79b8d79fe6f280e10f1718c5b3889ff23eb4c4c56224284e76fe1869ec7010b",
+      "bytes": 10977,
+      "purpose": "Electric quotient, relative rotations, spin witnesses, actual kinetic quotient and magnetic bundle domain."
+    },
+    {
+      "path": "research/global_evolution_charges_exact.py",
+      "sha256": "b8303f3dfc3d034625d82edbd4e738543c36216144297af798b5c666265326d6",
+      "bytes": 4552,
+      "purpose": "Unchanged exact tensor and charge normalizations."
+    },
+    {
+      "path": "research/global_evolution_charges_identities.json",
+      "sha256": "1a10980cc00e709fcec0fda830522f0d525e3e5410838eff4aa591c410dc14b7",
+      "bytes": 1987,
+      "purpose": "Archived successful 23/23 exact charge/strain identities; historical scope flags unchanged."
+    },
+    {
+      "path": "research/monopole_physical_boundary_tt.py",
+      "sha256": "ec6ece0bf45cc5c1bb1a83bc48dc234f3ff0c21ed6e4efab89d1a90ca1ad1a4a",
+      "bytes": 2315,
+      "purpose": "Cartesian transverse-tracefree translation tensor, conformal rule and opposite-end asymptotics."
+    },
+    {
+      "path": "research/physical_ell1_conformal_proof.md",
+      "sha256": "ab84587ab85a35ba0f8bf9728f0a4ec276d503cf19335b11f6a4822a8e447500",
+      "bytes": 7925,
+      "purpose": "Polar dipole reduction and six retained end translations, including distinct static and kinetic closure arguments."
+    },
+    {
+      "path": "research/global_evolution_structural_closure.md",
+      "sha256": "a9f532b6feda096015f8b970898eeb707233fc04ffeb3fac7165d632f7978af6",
+      "bytes": 21646,
+      "purpose": "Closed axial form, exact axial kernel, polar dipole completeness and homogeneous reconstruction framework."
+    },
+    {
+      "path": "research/R16_GLOBAL_LINEAR_ENERGY_ORBITAL_THEOREM.md",
+      "sha256": "c9ea94000ab43cba8b9fff21151aa036f558c2a4c675e4b832d01357b49b3158",
+      "bytes": 26408,
+      "purpose": "Authoritative completed assembly superseding historically conditional intermediate notes."
+    }
+  ],
+  "publication_file": "axial_and_neutral.tex",
+  "publication_labels": [
+    "sec:axial-energy",
+    "eq:axial-invariants",
+    "eq:axial-factorization",
+    "sec:neutral-kernel",
+    "eq:complete-neutral-kernel",
+    "eq:neutral-free-evolution"
+  ],
+  "parent_reference": "sec:polar-positivity",
+  "isolated_compile": "3 A4 pages at11pt/24mm, no overfull or underfull warnings; only references needing the assembled main."
+}
