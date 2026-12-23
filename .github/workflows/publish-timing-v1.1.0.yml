@@ -6,7 +6,7 @@ permissions:
   contents: write
 jobs:
   release:
-    if: github.repository == 'MeteMurat/two-ended-maxwell-wormhole-stability' && github.event.created
+    if: github.repository == 'MeteMurat/two-ended-maxwell-wormhole-stability' && github.event.before == 'c7dd84222e6fadf47a578e7bc245140e3e8d50bd'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -22,10 +22,15 @@ jobs:
           test -z "$(gh api "repos/$GH_REPO/git/matching-refs/tags/v1.1.0" --jq '.[].ref')"
           mkdir timing
           for name in .gitattributes README.md requirements.txt predictions.py two_receivers.py verify.py radial_predictions.csv two_receivers.csv timing_curves.csv Response.pdf Timing.pdf SHA256SUMS.txt; do
-            gh api "repos/$GH_REPO/contents/timing/$name?ref=$REV" -H 'Accept: application/vnd.github.raw+json' > "timing/$name"
+            echo "Verifying $name"
+            gh api "repos/$GH_REPO/contents/timing/$name?ref=$REV" --jq .content | base64 --decode > "timing/$name"
           done
           (cd timing && sha256sum -c SHA256SUMS.txt)
           zip -q -r Maxwell_timing_v1.1.0.zip timing
           sha256sum Maxwell_timing_v1.1.0.zip > Maxwell_timing_v1.1.0.zip.sha256
-          gh api "repos/$GH_REPO/contents/RELEASE_NOTES_v1.1.0.md?ref=$REV" -H 'Accept: application/vnd.github.raw+json' > notes.md
+          gh api "repos/$GH_REPO/contents/RELEASE_NOTES_v1.1.0.md?ref=$REV" --jq .content | base64 --decode > notes.md
           gh release create v1.1.0 Maxwell_timing_v1.1.0.zip Maxwell_timing_v1.1.0.zip.sha256 --target "$REV" --title "Radial wave delays and two-receiver timing v1.1.0" --notes-file notes.md
+          mkdir downloaded
+          gh release download v1.1.0 -D downloaded -p 'Maxwell_timing_v1.1.0.zip*'
+          (cd downloaded && sha256sum -c Maxwell_timing_v1.1.0.zip.sha256 && cmp Maxwell_timing_v1.1.0.zip ../Maxwell_timing_v1.1.0.zip)
+          cat Maxwell_timing_v1.1.0.zip.sha256
