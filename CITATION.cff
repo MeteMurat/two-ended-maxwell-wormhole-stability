@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the archived version of the numerical and analytic code accompanying the wormhole study."
-title: "Numerical and analytic sources for a two-ended Maxwell wormhole in spatially covariant gravity"
+message: "Please cite the version used. The original stability archive is attached to v1.0.0."
+title: "Two-ended Maxwell wormhole. Radial propagation and two-receiver timing"
 type: software
 authors:
   - family-names: "Türkoğlu"
     given-names: "Murat Metehan"
-version: "1.0.0"
+version: "1.1.0"
 repository-code: "https://github.com/MeteMurat/two-ended-maxwell-wormhole-stability"
-# DOI will be added after a tagged release is permanently archived.
+abstract: "Code and synthetic timing data accompanying Monopole oscillations and radial wave delays at fixed wormhole geometry. The timing directory contains two calculation scripts, three data tables, two figures and a verification program."
